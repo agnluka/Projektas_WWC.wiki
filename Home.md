@@ -26,7 +26,7 @@ Sukurti žaidėjų gyvybių skaičiuoklę.
 Sukurti priešą ir jo funkcijas.
 Padaryti kiekviename lygyje taškų skaičiuoklę.
 Ir t.t. 
-Pilnas užduočių sąrašas pateiktas šiame puslapyje.
+Pilnas užduočių sąrašas pateiktas [šiame puslapyje](https://github.com/agnluka/Projektas_WWC/wiki/Backlog).
 
 ### Architektūra
 ***
