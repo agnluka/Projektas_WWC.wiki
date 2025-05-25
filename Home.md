@@ -32,6 +32,31 @@ Pilnas užduočių sąrašas pateiktas [šiame puslapyje](https://github.com/agn
 ***
 Tik paleidus žaidimą pirmas atvaizduojamas objektas yra pagrindinio meniu scena ir klasė, kuri saugo mygtukų funkcijų metodus. Šie mygtukai veikia, kaip jungtys į kitas scenas, pavyzdžiui, nustatymai, aprangos meniu arba išėjimas iš žaidimo. Paspaudus mygtuką nustatymai (options) yra užkraunama nustatymų scena, kurioje yra valdomi žaidimo efektų ir muzikos garso lygiai. Grįžus į pagrindinį meniu galima paspausti mygtukus atsakingus už žaidimo režimo pasirinkimą ir nuvedimą į aprangos pasirinkimo (customization) meniu sceną. Šioje scenoje esanti klasė, saugo aprangos bei žaidėjo spalvos pasirinkimus, kurie vėliau matomi žaidžiant lygiuose. Iš aprangos scenos pereinama į lygių pasirinkimo (level select) meniu klasėje, kurioje yra aprašomas trijų lygių mygtukų funkcionalumas. Paspaudus ant norimo lygio (mygtuko), pereinama į lygio sceną, kurioje iš karto paleidžiamas atgalinio skaičiavimo metodas ir žaidėjo kontrolių lentelė. Po trijų sekundžių metodas ir objektas yra išjungiami ir paleidžiami laikmačio bei žaidėjų judėjimo ir šaudymo metodai. Jeigu žaidėjai nušauną vienas kitą dar nepasibaigus laikmačiui arba laikmatis pasibaigia lygis sustabdomas ir atidaromas žaidimo pabaigos (game over) langas. Šiame lange esanti klasė yra atsakinga už žaidimo grįžimą į pagrindinį meniu, lygio perkrovimą, išėjimą iš žaidimo ir svarbiausiai parodoma, kuris žaidėjas nugalėjo ir kiek taškų surinko.
 
+### Testavimas
+***
+<html>
+
+<body lang=PL style='tab-interval:35.4pt;word-wrap:break-word'>
+<!--StartFragment-->
+
+
+Nr. | Veiksmas | Hipotezė | Rezultatas
+-- | -- | -- | --
+1 | Spaudžiamas „1 player mode” arba „2 player   mode” mygtukas | Pereinama į aprengimo meniu | Hipotezė pasitvirtino
+2 | Spaudžiamas „Levels” mygtukas aprengimo   meniu | Pereinama į lygių pasirinkimo meniu | Hipotezė pasitvirtino
+3 | Spaudžiamas pasirinktas lygis („Cepelinai”,   „Gravitacija”, „Platformos”) | Pereinama į patį žaidimą, užkrautas   fonas yra pagal pasirinktą lygį | Hipotezė pasitvirtino
+4 | Spaudžiami mygtukai „W“, „A“, „S“, „D“   arba rodyklytės, jei dviejų žaidėjų režimas | Atitinkami žaidėjai pajuda | Hipotezė pasitvirtino
+5 | Vieno žaidėjo režimas yra pasirinktas | Priešas juda ties žaidėjo ir jį šaudo | Hipotezė pasitvirtino
+6 | Žaidėjas nušauna kitą žaidėją arba   prieša | Žaidimas baigiasi, rodomas laimėtojo   vardas | Hipotezė pasitvirtino
+
+
+
+<!--EndFragment-->
+</body>
+
+</html>
+
+
 ### Vartotojo dokumentacija
 ***
 Atidarius žaidimą matome pagrindinį meniu, kuriame yra 4 mygtukai: 1 player - vieno žaidėjo režimas, 2 players - dviejų žaidėjų režimas, options ir quit.
