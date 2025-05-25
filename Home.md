@@ -32,35 +32,41 @@ Pilnas užduočių sąrašas pateiktas [šiame puslapyje](https://github.com/agn
 ***
 Tik paleidus žaidimą pirmas atvaizduojamas objektas yra pagrindinio meniu scena ir klasė, kuri saugo mygtukų funkcijų metodus. Šie mygtukai veikia, kaip jungtys į kitas scenas, pavyzdžiui, nustatymai, aprangos meniu arba išėjimas iš žaidimo. Paspaudus mygtuką nustatymai (options) yra užkraunama nustatymų scena, kurioje yra valdomi žaidimo efektų ir muzikos garso lygiai. Grįžus į pagrindinį meniu galima paspausti mygtukus atsakingus už žaidimo režimo pasirinkimą ir nuvedimą į aprangos pasirinkimo (customization) meniu sceną. Šioje scenoje esanti klasė, saugo aprangos bei žaidėjo spalvos pasirinkimus, kurie vėliau matomi žaidžiant lygiuose. Iš aprangos scenos pereinama į lygių pasirinkimo (level select) meniu klasėje, kurioje yra aprašomas trijų lygių mygtukų funkcionalumas. Paspaudus ant norimo lygio (mygtuko), pereinama į lygio sceną, kurioje iš karto paleidžiamas atgalinio skaičiavimo metodas ir žaidėjo kontrolių lentelė. Po trijų sekundžių metodas ir objektas yra išjungiami ir paleidžiami laikmačio bei žaidėjų judėjimo ir šaudymo metodai. Jeigu žaidėjai nušauną vienas kitą dar nepasibaigus laikmačiui arba laikmatis pasibaigia lygis sustabdomas ir atidaromas žaidimo pabaigos (game over) langas. Šiame lange esanti klasė yra atsakinga už žaidimo grįžimą į pagrindinį meniu, lygio perkrovimą, išėjimą iš žaidimo ir svarbiausiai parodoma, kuris žaidėjas nugalėjo ir kiek taškų surinko.
 
-### Testavimas
-***
-womp womp womp
-
 ### Vartotojo dokumentacija
 ***
 Atidarius žaidimą matome pagrindinį meniu, kuriame yra 4 mygtukai: 1 player - vieno žaidėjo režimas, 2 players - dviejų žaidėjų režimas, options ir quit.
+![image](https://github.com/user-attachments/assets/2cd48a93-a7a8-4de8-84c3-16d6815ec1bd)
 
 Options lange galima pasirinkti foninio garso stiprumą ir garso efektų stiprumą.
+![image](https://github.com/user-attachments/assets/e3a01820-d0e8-4049-b13c-8d53c59930fd)
 
 Norint pradėti žaidimą reikia pasirinkti vieną iš player mygtuku: 1 player arba 2 players.
 
 Pasirinkus 1 player režimą, vartotojas valdys tik vieną veikėją ir rungsis prieš kompiuteriu valdomą veikėją. Pasirinkus 2 players režimą, žaidimą turės valdyti du vartotojai ir rungsis vienas prieš kitą.
 
 Pasirinkus norimą režimą, vartotojas perkeliamas į aprangos pasirinkimo langą. Jame vartotojas gali parinkti žaidėjų aprangas - kepurė ir rūbai, ir gali pasirinkti vieną iš siūlomų veikėjo spalvų.
+![image](https://github.com/user-attachments/assets/a173d97d-ccf3-4f1f-900b-ee7f5ebff9d9)
+
 
 Pasirinkus veikėjo aprangą toliau vartotojas perkeliamas į lygių pasirinkimo langą, kurime gali pasirinkti vieną iš trijų lygių: “Gedimino pilis”, “Gravitacija” ir “Platformos”.
+![image](https://github.com/user-attachments/assets/284555d6-cc71-4bba-8e01-3db7ab4c4045)
+
 
 Pasirinkus vieną iš lygių, kiekvieno žaidimo pradžioje pasirodo mygtukų instrukcijos, kurios rodomos ekrane 3 sekundes, kol žaidimas pradedamas
 
 Lygis “Gedimino pilis”:
+![image](https://github.com/user-attachments/assets/32e7040e-3f8f-4c89-bc3d-341e6c66d5c4)
 
 Vartotojas atsiras lygyje, kurio iliustracijos turi lietuvišką tematiką - fone matosi vilniaus Gedimino bokštas, danguje vietoj debesų skraido cepelinai, o šio lygio šaudomasis ginklas yra cepelinų bazūka. Lygyje žaidėjas šaudo cepelinų šoviniais.
 
 Lygis “Gravitacija”:
+![image](https://github.com/user-attachments/assets/7b2bc935-3984-407c-8678-53c6c9dbaf97)
 
 Vartotojas atsiras lygyje, kurio iliustracijos turi kosmoso tematiką. Šiame lygyje vartotojai juda ant mėnulio ir šaudo pistoletais. Ypatinga šio lygio funkcija, kad pašokus į viršų jaučiasi gravitacijos nebuvimas, t.y. pašokimas į viršų būna daug aukštesnis.
 
 Lygis “Platformos”:
+![image](https://github.com/user-attachments/assets/42b7fb40-9e65-4935-82b5-251554e2ddef)
+
 
 Vartotojas atsiras lygyje, kuris turi kosmoso tematikos iliustracijas, tačiau šiame lygyje atsirnda papildomos funkcijos - judančios platformos, ant kurių galima užšokti ir nuo jų nušokti. Taip padidėja žaidimo sudėtingumas. Šiame lygyje vartotojai šaudo šaunamuoju ginklu “lazeris”.
 
